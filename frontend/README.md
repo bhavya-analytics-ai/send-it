@@ -6,8 +6,8 @@ The backend is focused on speed, safety, and clean request handling. It accepts 
 
 First, create and activate a virtual environment (optional but recommended), then install dependencies:
 
-```bash
-pip install -r requirements.txt```
+bash
+pip install -r requirements.txt
 Run the development server:
 uvicorn main:app --reload --port 8000
 Open http://127.0.0.1:8000/docs in your browser to explore the API using Swagger UI.
