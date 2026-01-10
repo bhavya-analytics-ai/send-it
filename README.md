@@ -82,3 +82,10 @@ See:
 
 Active development.  
 Focused on tone realism, UX polish, and product feel.
+
+---
+
+## 👤 Author
+**Bhavya Pandya**  
+LinkedIn: https://www.linkedin.com/in/bhavya-91p/
+
